@@ -43,7 +43,7 @@ footer{text-align:center;color:var(--muted);padding:0 20px 32px}
 <header>
   <div class="eyebrow">Research Project</div>
   <h1>References</h1>
-  <p>Literature on RFID and QR-based attendance systems, plus supporting work in data analysis, collected for the G.A.T.E research prototype.</p>
+  <p>Literature on RFID-based student attendance systems, collected for the G.A.T.E research prototype.</p>
 </header>
 <main>
   <div class="controls">
@@ -61,14 +61,9 @@ footer{text-align:center;color:var(--muted);padding:0 20px 32px}
 <footer>Citations in APA 7th edition format.</footer>
 <script>
 var REFS=[
-{a:"AlKheder, S., AlRukaibi, F., & Aiash, A.",y:2022,t:"Location and time factors' effect on types of traffic accident in Kuwait.",v:"International Journal of Data Analysis Techniques and Strategies, 14(1), 22–31.",l:"https://doi.org/10.1504/ijdats.2022.121517",g:"Data & ML"},
 {a:"Chatterjee, S., & Babu, V. R.",y:2026,t:"Student attendance system using RFID.",v:"International Journal of Emerging Science and Engineering, 14(5), 16–18.",l:"https://doi.org/10.35940/ijese.E1081.14050426",g:"RFID"},
 {a:"Chunarkar, K., Maheshkar, S., & Patil, A.",y:2023,t:"RFID attendance system.",v:"International Journal of Advanced Research in Science, Communication and Technology, 3(1), 466–471.",l:"https://doi.org/10.48175/IJARSCT-14067",g:"RFID"},
-{a:"Garridos, C. R.",y:2023,t:"Automated daily attendance monitoring system using QR (Quick Response) code.",v:"DLSU Research Congress 2023, De La Salle University, Manila, Philippines.",l:"https://animorepository.dlsu.edu.ph/conf_archers/2023/paper_innov/6/",g:"QR Code"},
-{a:"Kumar, P. J. V., Madarvali, P., Mahesh, B., Reddy, J. G., Mahidhar, C., & Reddy, D. S.",y:2025,t:"QR code-based attendance system using deep learning.",v:"Proceedings of the International Conference on Research and Development in Information, Communication, and Computing Technologies, 2, 383–388.",l:"https://doi.org/10.5220/0013883300004919",g:"QR Code"},
 {a:"Kumari, K., Shaw, G., Sukul, D., Majumdar, A., & Ghosal, A.",y:2026,t:"RFID-based smart attendance management systems using IoT and cloud platforms.",v:"International Journal for Research in Applied Science & Engineering Technology, 14(5), 1826–1831.",l:"https://doi.org/10.22214/ijraset.2026.82826",g:"RFID"},
-{a:"Mukherjee, T., Mitra, A., Giri, L., Khan, S., & Datta.",y:2021,t:"RFID based attendance management system.",v:"International Journal for Research in Applied Science and Engineering Technology, 9(6), 268–275.",l:"https://doi.org/10.22214/ijraset.2021.34904",g:"RFID"},
-{a:"Roy, D. G., Bhattacharjee, A., Das, R., & Das, P.",y:2025,t:"Trigger based smart attendance framework with machine learning for predictive student performance analysis.",v:"International Journal of Research and Review, 12(5), 321–327.",l:"https://doi.org/10.52403/ijrr.20250535",g:"Data & ML"},
 {a:"Shaq, K., & Bibi, S.",y:2023,t:"IoT based smart attendance system using RFID: A systematic literature review.",v:"arXiv.",l:"https://doi.org/10.48550/arXiv.2308.02591",g:"RFID"},
 {a:"Sharma, S., Monika, S., Prasad, S. V. S., Dasari, K., & Kamaganikuntla, S.",y:2022,t:"RFID based low cost attendance recording and proxy avoidance system.",v:"2022 International Conference on Advancements in Smart, Secure and Intelligent Computing (ASSIC), 1–5.",l:"https://doi.org/10.1109/assic55218.2022.10088295",g:"RFID"}
 ];
@@ -78,7 +73,7 @@ function el(n,c,t){var e=document.createElement(n);if(c)e.className=c;if(t!=null
 function apa(r){return r.a+" ("+r.y+"). "+r.t+" "+r.v+" "+r.l}
 function chips(){
   var box=$("chips");box.textContent="";
-  ["All","RFID","QR Code","Data & ML"].forEach(function(n){
+  [].forEach(function(n){
     var c=el("button","chip",n);c.type="button";c.setAttribute("aria-pressed",String(n===tag));
     c.onclick=function(){tag=n;chips();render()};box.appendChild(c)});
 }
